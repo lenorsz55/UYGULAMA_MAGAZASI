@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "id": "com.ornek.arac1",
+      "name": "Örnek Araç",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "description": "Kendi hazırladığım ilk uygulama.",
+      "icon": "https://raw.githubusercontent.com/KULLANICI_ADIN/DEPO_ADIN/main/ikon1.png",
+      "apk_url": "https://github.com/KULLANICI_ADIN/DEPO_ADIN/releases/download/v1.0/arac1.apk"
+    }
+  ]
+}
